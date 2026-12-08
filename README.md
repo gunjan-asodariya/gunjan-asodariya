@@ -187,19 +187,21 @@ Advanced Mathematics, Python for Problem Solving, deeper full-stack development,
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%">
 
+
 ## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=shivam-kotadiya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=BD93F9" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gunjan-asodariya&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF&icon_color=BD93F9" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivam-kotadiya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunjan-asodariya&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F7FF" />
 
 <br><br>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=shivam-kotadiya&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=BD93F9&currStreakLabel=00F7FF" />
+<img width="90%" src="https://streak-stats.demolab.com?user=gunjan-asodariya&theme=tokyonight&hide_border=true&background=0D1117&ring=00F7FF&fire=BD93F9&currStreakLabel=00F7FF" />
 
 </div>
+
 
 
 ### 🐍 Contribution Snake

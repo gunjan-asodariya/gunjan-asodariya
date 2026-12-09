@@ -41,7 +41,7 @@ Here are some ideas to get you started:
 <img src="./banner.svg" width="100%"/>
 
 <!-- ============ TERMINAL-STYLE TYPING INTRO (secondary line) ============ -->
-<a href="https://github.com/tarangvaghasiya">
+<a href="https://github.com/gunjan-asodariya">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=00C2CB&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=90&lines=status+%3E+Learning+%2B+Building+%2B+Shipping;print(%22Consistency+beats+intensity.%22)" alt="Typing SVG"/>
 </a>
 
@@ -62,7 +62,7 @@ Here are some ideas to get you started:
 <td width="60%" valign="top">
 
 ```bash
-$ cat tarang.json
+$ cat gunjan.json
 ```
 ```json
 {

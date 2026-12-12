@@ -108,7 +108,7 @@ $ cat gunjan.json
 | Git & GitHub: Tools for Modern Development | ✅ Core Skill |
 | Frontend Foundations: HTML, CSS & JavaScript | ✅ Core Skill |
 | Design Essentials: UI/UX, Figma | ✅ Core Skill |
-| Programming for Problem Solving (Python) | 🟢 In Progress |
+| Programming for Problem Solving (Python) | ✅ Core Skill |
 
 </details>
 
